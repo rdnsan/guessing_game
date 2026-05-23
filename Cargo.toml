@@ -1,0 +1,8 @@
+[package]
+name = "guessing_game"
+version = "0.1.0"
+description = "A simple guessing game written in Rust."
+edition = "2024"
+
+[dependencies]
+rand = "0.8.5"
